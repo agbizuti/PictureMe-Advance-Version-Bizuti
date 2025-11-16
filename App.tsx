@@ -703,8 +703,9 @@ const App: React.FC = () => {
                 
                 <div className="w-full max-w-6xl mx-auto">
                     <header className="text-center my-12">
-                        <h1 className="text-6xl md:text-7xl font-caveat text-white tracking-tight">
-                            Picture<span className="text-yellow-400">Me</span>
+                        <h1 className="text-6xl md:text-7xl font-caveat text-white tracking-tight flex items-baseline justify-center gap-x-4 flex-wrap">
+                            <span>Picture <span className="text-yellow-400">Me</span></span>
+                            <span className="text-3xl md:text-4xl text-gray-400 font-sans tracking-normal font-medium">by <span className="text-yellow-400">Bizuti</span></span>
                         </h1>
                         <p className="mt-4 text-lg text-gray-500">Transforme as suas fotos com o poder da IA do Gemini.</p>
                     </header>
